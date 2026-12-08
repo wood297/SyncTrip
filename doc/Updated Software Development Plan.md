@@ -458,6 +458,10 @@ Standards References:
 
 [SyncTrip Verification and Validation Plan](Verification%20and%20Validation.pdf)
 
+## Gantt Chart
+
+[SyncTrip Spring 2027 Gantt chart](https://github.com/users/sathvikvalluri/projects/3/views/1)
+
 ## GenAI Statement
 
 - Kira Sun used GenAI to review system requirements and ensure clarity in the descriptions, as well as to ensure that all software requirements are appropriately linked and covered.
