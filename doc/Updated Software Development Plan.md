@@ -454,6 +454,10 @@ Standards References:
 [3] W3C, "Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies (WCAG2ICT)," W3C Group Note, Dec. 11, 2025. [Online]. Available: https://www.w3.org/TR/wcag2ict-22/
 [4] R. Fielding, M. Nottingham, and J. Reschke, Eds., "HTTP Semantics," IETF, RFC 9110, Jun. 2022. [Online]. Available: https://www.rfc-editor.org/rfc/rfc9110.html
 
+## Verification and Validation Plan
+
+[SyncTrip Verification and Validation Plan](Verification%20and%20Validation.pdf)
+
 ## GenAI Statement
 
 - Kira Sun used GenAI to review system requirements and ensure clarity in the descriptions, as well as to ensure that all software requirements are appropriately linked and covered.
