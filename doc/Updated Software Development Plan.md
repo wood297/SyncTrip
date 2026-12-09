@@ -305,7 +305,7 @@ The system shall support only the English language for user interface. Due to th
 - Rationale: Interface customization allows users to personalize their trips and visually distinguish between multiple itineraries.
 - Test Method: Create a test trip and modify its appearance by changing the background, button, and input field colors, uploading a header image, and selecting a trip icon. Save the changes, close and reopen the trip, and verify that all 5 customization settings are correctly preserved and displayed. Verify that modifying one trip's appearance does not affect the appearance of another trip.
 - Supporting Context: Customization settings apply to individual trips rather than the entire application. Authorized users are trip members with permission to modify trip settings.
-- Trace: REQ-06 UI & Drag-and-Drop Management
+- Trace: REQ-06 User Interface
 - Priority: Could Have
 
 ### FR-22: Trip Creation and Ownership
@@ -385,7 +385,7 @@ The system shall support only the English language for user interface. Due to th
 - Brief Title: Battery Efficiency
 - Statement: During a representative two-hour trip session, enabling SyncTrip’s background synchronization and location sharing shall increase average battery drain by no more than 5 percentage points compared with a baseline session on the same device under equivalent conditions.
 - Rationale: Travelers relying on mobile devices during trips cannot afford apps that drain battery life or overheat their devices.
-- Test Method: On the same test device, conduct a 2-hour baseline session with SyncTrip's background synchronization and location sharing disabled and record the battery percentage decrease. Under otherwise equivalent device, network, screen, and background-application conditions, conduct a second 2-hour session with SyncTrip background synchronization and location sharing enabled, including at least 10 synchronization events and periodic location updates. Calculate the difference in battery percentage decrease between the two sessions. Repeat the baseline and SyncTrip tests 3 times each. Verify that the average additional battery consumption attributable to the SyncTrip test condition does not exceed 20 percentage points over the 2-hour period.
+- Test Method: On the same test device, conduct a 2-hour baseline session with SyncTrip's background synchronization and location sharing disabled and record the battery percentage decrease. Under otherwise equivalent device, network, screen, and background-application conditions, conduct a second 2-hour session with SyncTrip background synchronization and location sharing enabled, including at least 10 synchronization events and periodic location updates. Calculate the difference in battery percentage decrease between the two sessions. Repeat the baseline and SyncTrip tests 3 times each. Verify that the average additional battery consumption attributable to the SyncTrip test condition does not exceed 5 percentage points over the 2-hour period.
 - Supporting Context: A representative trip session includes normal background synchronization and periodic location updates expected during active trip use. Battery testing shall use the same test device, network configuration, location-sharing configuration, and background-task settings for all test runs.
 - Trace: REQ-07 Power & Battery Efficiency
 - Priority: Should Have
